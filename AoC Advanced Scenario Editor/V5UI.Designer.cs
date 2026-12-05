@@ -97,6 +97,10 @@ namespace AoC_Advanced_Scenario_Editor
             ImportCities = new Krypton.Toolkit.KryptonButton();
             PasteCityNames = new Krypton.Toolkit.KryptonButton();
             CitiesTable = new Krypton.Toolkit.KryptonDataGridView();
+            cityX = new Krypton.Toolkit.KryptonDataGridViewNumericUpDownColumn();
+            cityY = new Krypton.Toolkit.KryptonDataGridViewNumericUpDownColumn();
+            CityName = new Krypton.Toolkit.KryptonDataGridViewTextBoxColumn();
+            CityRightfulOwner = new Krypton.Toolkit.KryptonDataGridViewComboBoxColumn();
             CityPreview = new Krypton.Toolkit.KryptonPictureBox();
             AlliancesTab = new Krypton.Navigator.KryptonPage();
             AlliancePreview = new Krypton.Toolkit.KryptonPictureBox();
@@ -173,10 +177,6 @@ namespace AoC_Advanced_Scenario_Editor
             ExportAsScenario = new Krypton.Toolkit.KryptonRadioButton();
             ExportAsSave = new Krypton.Toolkit.KryptonRadioButton();
             ColorPicker = new Krypton.Toolkit.KryptonColorDialog();
-            cityX = new Krypton.Toolkit.KryptonDataGridViewNumericUpDownColumn();
-            cityY = new Krypton.Toolkit.KryptonDataGridViewNumericUpDownColumn();
-            CityName = new Krypton.Toolkit.KryptonDataGridViewTextBoxColumn();
-            CityRightfulOwner = new Krypton.Toolkit.KryptonDataGridViewComboBoxColumn();
             ((System.ComponentModel.ISupportInitialize)TabSelect).BeginInit();
             ((System.ComponentModel.ISupportInitialize)ThemeSwitch).BeginInit();
             ThemeSwitch.SuspendLayout();
@@ -1039,6 +1039,50 @@ namespace AoC_Advanced_Scenario_Editor
             CitiesTable.RowEnter += CitiesTable_RowEnter;
             CitiesTable.RowsRemoved += CitiesTable_RowsRemoved;
             // 
+            // cityX
+            // 
+            cityX.AllowDecimals = false;
+            cityX.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            cityX.FillWeight = 30F;
+            cityX.HeaderText = "X";
+            cityX.MinimumWidth = 25;
+            cityX.Name = "cityX";
+            cityX.Resizable = DataGridViewTriState.True;
+            cityX.SortMode = DataGridViewColumnSortMode.Automatic;
+            cityX.Width = 46;
+            // 
+            // cityY
+            // 
+            cityY.AllowDecimals = false;
+            cityY.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            cityY.FillWeight = 30F;
+            cityY.HeaderText = "Y";
+            cityY.MinimumWidth = 25;
+            cityY.Name = "cityY";
+            cityY.Resizable = DataGridViewTriState.True;
+            cityY.SortMode = DataGridViewColumnSortMode.Automatic;
+            cityY.Width = 46;
+            // 
+            // CityName
+            // 
+            CityName.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            CityName.FillWeight = 150F;
+            CityName.HeaderText = "Name";
+            CityName.MinimumWidth = 100;
+            CityName.Name = "CityName";
+            CityName.Resizable = DataGridViewTriState.True;
+            CityName.Width = 187;
+            // 
+            // CityRightfulOwner
+            // 
+            CityRightfulOwner.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            CityRightfulOwner.DropDownWidth = 121;
+            CityRightfulOwner.HeaderText = "Rightful owner";
+            CityRightfulOwner.MinimumWidth = 50;
+            CityRightfulOwner.Name = "CityRightfulOwner";
+            CityRightfulOwner.SortMode = DataGridViewColumnSortMode.Automatic;
+            CityRightfulOwner.Width = 111;
+            // 
             // CityPreview
             // 
             CityPreview.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
@@ -1758,7 +1802,7 @@ namespace AoC_Advanced_Scenario_Editor
             kryptonLabel30.Name = "kryptonLabel30";
             kryptonLabel30.Size = new Size(97, 20);
             kryptonLabel30.TabIndex = 35;
-            kryptonLabel30.Values.Text = "1.0.0";
+            kryptonLabel30.Values.Text = "1.0.1";
             // 
             // ConverterLink
             // 
@@ -1956,50 +2000,6 @@ namespace AoC_Advanced_Scenario_Editor
             ColorPicker.FullOpen = true;
             ColorPicker.Icon = (Icon)resources.GetObject("ColorPicker.Icon");
             ColorPicker.Title = null;
-            // 
-            // cityX
-            // 
-            cityX.AllowDecimals = false;
-            cityX.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            cityX.FillWeight = 30F;
-            cityX.HeaderText = "X";
-            cityX.MinimumWidth = 25;
-            cityX.Name = "cityX";
-            cityX.Resizable = DataGridViewTriState.True;
-            cityX.SortMode = DataGridViewColumnSortMode.Automatic;
-            cityX.Width = 38;
-            // 
-            // cityY
-            // 
-            cityY.AllowDecimals = false;
-            cityY.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            cityY.FillWeight = 30F;
-            cityY.HeaderText = "Y";
-            cityY.MinimumWidth = 25;
-            cityY.Name = "cityY";
-            cityY.Resizable = DataGridViewTriState.True;
-            cityY.SortMode = DataGridViewColumnSortMode.Automatic;
-            cityY.Width = 37;
-            // 
-            // CityName
-            // 
-            CityName.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            CityName.FillWeight = 150F;
-            CityName.HeaderText = "Name";
-            CityName.MinimumWidth = 100;
-            CityName.Name = "CityName";
-            CityName.Resizable = DataGridViewTriState.True;
-            CityName.Width = 189;
-            // 
-            // CityRightfulOwner
-            // 
-            CityRightfulOwner.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            CityRightfulOwner.DropDownWidth = 121;
-            CityRightfulOwner.HeaderText = "Rightful owner";
-            CityRightfulOwner.MinimumWidth = 50;
-            CityRightfulOwner.Name = "CityRightfulOwner";
-            CityRightfulOwner.SortMode = DataGridViewColumnSortMode.Automatic;
-            CityRightfulOwner.Width = 126;
             // 
             // V5UI
             // 

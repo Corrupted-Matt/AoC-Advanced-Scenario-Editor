@@ -805,6 +805,7 @@ namespace AoC_Advanced_Scenario_Editor
                 case Keys.Control:
                     foreach (var c in origin["cities"].AsArray())
                     {
+                        n = OwnerRaw[(int)origin["width"] * (int)c["y"] + (int)c["x"]];
                         c["r"] = n;
                     }
                     break;
